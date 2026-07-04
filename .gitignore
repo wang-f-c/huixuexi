@@ -1,0 +1,51 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+logs/
+*.log
+
+# 上传和输出
+upload/
+output/
+
+# 知识库数据
+knowledge_base/faiss_data/
+knowledge_base/chroma_data/
+
+# 大模型文件（需单独下载）
+models/
+
+# PPT模板文件
+ppt/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时/内部文档
+实现方案.md
+测试报告.md
+设计文档.md
+软件杯主题.txt
+study.svg
+query

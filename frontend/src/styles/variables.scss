@@ -1,0 +1,123 @@
+/**
+ * 全局样式变量定义
+ * 主色调：柔和蓝色 #409eff
+ * 圆角：统一 8px~12px
+ */
+
+// 主色调
+$primary-color: #409eff;
+$primary-light: #66b1ff;
+$primary-lighter: #c6e2ff;
+$primary-dark: #337ecc;
+
+// 功能色
+$success-color: #67c23a;
+$warning-color: #e6a23c;
+$danger-color: #f56c6c;
+$info-color: #909399;
+
+// 文字颜色
+$text-primary: #303133;
+$text-regular: #606266;
+$text-secondary: #909399;
+$text-placeholder: #c0c4cc;
+
+// 背景色
+$bg-primary: #f5f7fa;
+$bg-secondary: #ffffff;
+$bg-hover: #f0f7ff;
+
+// 边框颜色
+$border-color: #e4e7ed;
+$border-light: #ebeef5;
+$border-lighter: #f2f6fc;
+
+// 圆角
+$radius-small: 6px;
+$radius-base: 8px;
+$radius-large: 12px;
+$radius-round: 20px;
+
+// 阴影
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+$shadow-base: 0 4px 12px rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+// 过渡动画
+$transition-base: all 0.3s ease;
+$transition-fast: all 0.2s ease;
+$transition-slow: all 0.5s ease;
+
+// 主题蓝色系（页面中大量使用的 #1890FF 系列）
+$theme-blue: #1890FF;
+$theme-blue-light: #e6f7ff;
+$theme-blue-lighter: #f0f9ff;
+
+// 渐变色
+$gradient-blue: linear-gradient(135deg, #1890FF, #36cfc9);
+$gradient-green: linear-gradient(135deg, #52c41a, #95de64);
+$gradient-orange: linear-gradient(135deg, #faad14, #ffd666);
+$gradient-red: linear-gradient(135deg, #f5222d, #ff7a45);
+$gradient-purple: linear-gradient(135deg, #722ed1, #b37feb);
+
+// 代码块
+$code-bg: #282c34;
+$code-text: #abb2bf;
+$code-inline-bg: #f0f2f5;
+$code-inline-text: #c7254e;
+
+// 字体
+$font-mono: 'Consolas', 'Monaco', 'Courier New', monospace;
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 语义色浅底
+$success-light-bg: #f6ffed;
+$success-light-border: #b7eb8f;
+$success-dark: #389e0d;
+$success-lighter: #95de64;
+
+$warning-light-bg: #fffbe6;
+$warning-light-border: #ffe58f;
+$warning-lighter-bg: #FDF6EC;
+$warning-lighter-border: #F5DAB1;
+$warning-lighter: #ffd666;
+
+$danger-light-bg: #fff2f0;
+$danger-light-border: #ffa39e;
+$danger-dark: #cf1322;
+
+$purple-color: #722ed1;
+$purple-light: #b37feb;
+$purple-light-bg: #f9f0ff;
+$purple-light-border: #d3adf7;
+
+$teal-color: #36cfc9;
+$orange-color: #ff7a45;
+$cyan-color: #13c2c2;
+
+$theme-blue-border: #91d5ff;
+$primary-hover: #40a9ff;
+$primary-lighter-bg: #ecf5ff;
+$primary-border-light: #b3d8ff;
+$primary-lighter-border: #d6e8fa;
+
+$code-border: #3e4451;
+$code-dark-bg: #1F2937;
+$code-dark-text: #E5E7EB;
+
+$bg-tertiary: #f5f5f5;
+$bg-subtle: #f0f2f5;
+
+$border-disabled: #d9d9d9;
+$border-extra-light: #e8e8e8;
+$border-table: #ddd;
+$border-dashed: #e0e0e0;
+
+$login-gradient-start: #667eea;
+$login-gradient-end: #764ba2;
